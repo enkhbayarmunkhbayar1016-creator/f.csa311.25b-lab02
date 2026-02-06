@@ -1,19 +1,19 @@
 package edu.cmu.cs.cs214.lab02;
 
-import edu.cmu.cs.cs214.lab02.shapes.*;
+import edu.cmu.cs.cs214.lab02.shapes.Shape;
 
 public class Renderer {
-    public Rectangle rectangle;
-    
-    Renderer(Rectangle rectangle) {
-        this.rectangle = rectangle;
-    }
 
-    void draw() {
-        double area = rectangle.getArea();
+  public void draw(Shape shape) {
+    shape.draw(this);
+  }
 
-        // assume implementation
+  public void drawRectangle(double sideLen, double sideLen2) {
+    System.out.println("Drawing rectangle: " + sideLen + " x " + sideLen2);
+    // энд анхны rectangle-аа зурдаг кодоо тавина
+  }
 
-        System.out.println("Shape printed\n" + "Its area is " + area);
-    }
+  public void drawCircle(int radius) {
+    System.out.println("Drawing circle: r=" + radius);
+  }
 }

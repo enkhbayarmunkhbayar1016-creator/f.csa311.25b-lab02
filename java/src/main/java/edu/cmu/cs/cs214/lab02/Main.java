@@ -1,13 +1,13 @@
 package edu.cmu.cs.cs214.lab02;
 
+import edu.cmu.cs.cs214.lab02.shapes.Shape;
 import edu.cmu.cs.cs214.lab02.shapes.Rectangle;
 
 public class Main {
-    public static void main(String[] args) {
-        Rectangle rectangle = new Rectangle(2, 3);
+  public static void main(String[] args) {
+    Renderer renderer = new Renderer();
 
-        Renderer renderer = new Renderer(rectangle);
-
-        renderer.draw();
-    }
+    Shape s = new Rectangle(4, 3);
+    renderer.draw(s);
+  }
 }
